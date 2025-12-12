@@ -1,0 +1,49 @@
+
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.main-dive{
+    text-align: center;
+}
+
+#dice-head{
+    font-size: 40px;
+    color: red;
+    
+}
+
+button{
+    padding: 15px 45px;
+    border-radius: 6px;
+    border: none;
+    background-color: lightblue;
+}
+
+button:hover{
+    background-color: #00000098;
+}
+
+.image-slide{
+   animation: box 5s ease-in-out infinite;
+}
+
+
+/*@keyframes moveBox {
+  0%   { transform: translateY(0); }
+  100% { transform: translateY(50px); }
+  
+}*/
+
+img{
+    width: 150px;
+    height: 150px;
+    
+}
+
+@keyframes box { 
+ 0%  {transform: translateX(5px)}
+ 50%  {transform: translateY(20px)}
+ 20%  {transform: translateX(20px)}
+ 100%  {transform: translateY(400px)}
+}
+
